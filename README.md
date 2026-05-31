@@ -102,6 +102,8 @@ Built an interactive dark-themed HR Analytics Dashboard with:
 | 📊 Attrition by Job Role | Laboratory Technician highest (62) |
 | 🥧 Gender Ratio | Male 63.29% vs Female 36.71% |
 | 📋 Satisfaction Rating Table | Ratings by job role across 1-4 scale |
+<img width="1165" height="653" alt="Screenshot 2026-05-31 120343" src="https://github.com/user-attachments/assets/34c859e7-ceee-4c23-9220-ec88eba2f50a" />
+
 
 ---
 
